@@ -1,0 +1,7 @@
+﻿Console.WriteLine("Ingrese un numero: ");
+int numero =int.Parse(Console.ReadLine());
+
+if (numero == 0)
+{
+    Console.WriteLine("Su numero es cero");
+}
